@@ -1,0 +1,53 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+credentials.json
+secrets.json
+
+# runtime configs
+server_config.json
+runtime_mcp_servers.json
+config.local.json
+*.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# build
+build/
+dist/
+*.whl
+
+# runtime outputs and private data
+logs/
+log/
+runs/
+workspace/
+data/
+rag_storage/
+inputs/
+outputs/
+tmp/
+temp/
+*.log
+
+# notebooks outputs should be reviewed before publishing
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+.claude/
